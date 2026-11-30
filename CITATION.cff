@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "soil-ct-curation: curation of X-ray micro-CT images of six urban park soils for deep-learning segmentation"
+type: software
+authors:
+  - family-names: "INTCHI ROUFAI"
+    given-names: "Abdoul Latif"
+repository-code: "https://github.com/Lroufai/soil-ct-curation"
+license: MIT
+keywords:
+  - soil
+  - X-ray computed tomography
+  - image segmentation
+  - random forest
+  - FAIR data
+  - urban soils

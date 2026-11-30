@@ -1,5 +1,7 @@
 # soil-ct-curation
 
+[![tests](https://github.com/Lroufai/soil-ct-curation/actions/workflows/tests.yml/badge.svg)](https://github.com/Lroufai/soil-ct-curation/actions/workflows/tests.yml) ![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 **Curation of X-ray micro-CT images of six urban park soils for deep-learning segmentation: FAIR metadata, grey-value calibration, sparse annotations, a shared shallow classifier and quality control, delivered in the format of [nnUNet4SoilXrayCT](https://github.com/MaxPhal/nnUNet4SoilXrayCT).**
 
 Generic segmentation models for soil X-ray CT need training images from many soils, scanned on different instruments, annotated consistently and documented well enough to be reused. This repository takes one real dataset through that whole chain: six undisturbed topsoil cores from public parks in Lausanne (Switzerland), scanned at 20 µm. Urban park topsoils are reworked, rich in coarse fragments and structurally diverse, a soil type that broadens training sets built mostly on agricultural soils.
@@ -84,6 +86,7 @@ python 03_segment_random_forest.py
 python 04_calibration_effect.py
 python 05_figures.py
 python review_in_napari.py LAU-OLY # optional manual review (pip install "napari[all]")
+python -m pytest -q tests          # calibration and seeding on a synthetic volume, metadata checks; no raw data needed
 ```
 
 The raw reconstructions (about 9 GB per sample) and the derived cut-outs are not stored in this repository. Metadata records, results and figures are.
